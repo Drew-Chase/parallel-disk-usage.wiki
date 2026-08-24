@@ -3,17 +3,15 @@ Welcome to the parallel-disk-usage wiki!
 `parallel-disk-usage` is a highly parallelized directory tree analyzer. It ships as the `pdu`
 command-line program and as a reusable Rust library.
 
-## Using the command-line program
+## Command-line program
 
 * [CLI Usage](CLI-Usage) documents every flag and argument of `pdu`.
 
-## Using the crate as a library
+## Library
 
-* [Library Overview](Library-Overview) explains the measure, transform, render pipeline and the
-  central types.
-* [Getting Started](Library-Getting-Started) walks through installation and a first program.
-* [Feature Flags](Library-Feature-Flags) covers what to enable, and what is conditional on
-  platform.
+* [Library Overview](Library-Overview): the measure, transform, render pipeline and the central types.
+* [Getting Started](Library-Getting-Started): installation and a first program.
+* [Feature Flags](Library-Feature-Flags): what to enable, and what is platform-conditional.
 
 ### Core API
 
@@ -28,8 +26,8 @@ command-line program and as a reusable Rust library.
 
 ### Reference
 
-* [Recipes](Library-Recipes): complete examples for common tasks.
+* [Recipes](Library-Recipes): examples for common tasks.
 * [Module Index](Library-Module-Index): a map of the crate.
 
-The generated API documentation is at
+Generated API documentation is at
 [docs.rs/parallel-disk-usage](https://docs.rs/parallel-disk-usage).
